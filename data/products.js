@@ -1,6 +1,6 @@
 /* HMZ-Bytes product catalog. Update this file when a product changes or a new app is released. */
 window.HMZ_CATALOG = {
-  "updated": "2026-11-14",
+  "updated": "2026-11-26",
   "currency": "USD",
   "license": {
     "en": "Gumroad licenses support up to 2 devices and require online verification every 7 days. Direct licenses issued by HMZ-Bytes are verified every 14 days.",
@@ -146,7 +146,7 @@ window.HMZ_CATALOG = {
     {
       "id": "omni-calc-studio",
       "name": "OmniCalc Studio",
-      "version": "3.0",
+      "version": "3.0.0",
       "status": "live",
       "category": "productivity",
       "url": "https://hmzbytes.gumroad.com/l/OmniCalc-Studio",
@@ -165,145 +165,119 @@ window.HMZ_CATALOG = {
         "payWhatYouWant": true
       },
       "categoryLabel": {
-        "en": "Calculator & POS",
-        "ar": "حاسبة ونقطة بيع"
+        "en": "Scientific & Engineering",
+        "ar": "الحسابات العلمية والهندسية"
       },
       "tagline": {
-        "en": "More than a calculator. Your everyday business workspace.",
-        "ar": "أكثر من مجرد آلة حاسبة. مساحة عملك اليومية للأعمال."
+        "en": "A complete scientific and engineering workspace for Windows.",
+        "ar": "مساحة عمل متكاملة للحسابات العلمية والهندسية على Windows."
       },
       "summary": {
-        "en": "Version 3.0 brings a scientific calculator, 57 specialized calculators, a 16-category unit converter, graph plotting and a local cashier/POS workspace into one Windows app.",
-        "ar": "الإصدار 3.0 يجمع حاسبة علمية و57 حاسبة متخصصة ومحوّل وحدات بـ16 فئة ورسم الدوال ومساحة كاشير ونقطة بيع محلية في تطبيق Windows واحد."
+        "en": "OmniCalc Studio 3.0.0 brings 77 specialist calculators together with graphing, symbolic mathematics, numerical methods, scientific workspaces, notebooks and reporting in one bilingual Windows app.",
+        "ar": "يجمع OmniCalc Studio 3.0.0 عدد 77 حاسبة متخصصة مع رسم الدوال والرياضيات الرمزية والطرق العددية والمعامل العلمية ودفاتر العمل والتقارير في تطبيق Windows واحد ثنائي اللغة."
       },
       "highlights": {
         "en": [
-          "57 specialized calculators",
-          "16 converter categories",
-          "Local cashier / POS"
+          "77 specialist calculators",
+          "Scientific & engineering labs",
+          "Arabic / English workspace"
         ],
         "ar": [
-          "57 حاسبة متخصصة",
-          "16 فئة للتحويل",
-          "كاشير ونقطة بيع محلية"
+          "77 حاسبة متخصصة",
+          "معامل علمية وهندسية",
+          "واجهة عربية وإنجليزية"
         ]
       },
-      "platform": "Windows desktop (EXE)",
+      "platform": "Windows 10 / 11 x64",
       "groups": [
         {
           "title": {
-            "en": "Scientific calculator and calculation tape",
-            "ar": "الحاسبة العلمية وشريط العمليات"
+            "en": "Scientific calculator and specialist tools",
+            "ar": "الحاسبة العلمية والأدوات المتخصصة"
           },
           "items": {
             "en": [
-              "Custom expression parser; calculations do not rely on Python eval().",
-              "Full-precision integer calculations for supported operations and cleaner decimal results.",
-              "Commercial percentage behavior, implicit multiplication, variables and live result preview.",
-              "Calculation tape with notes, restore-to-calculator, running total and TXT/CSV export."
+              "A dedicated scientific calculator with a custom expression parser, variables, memory and angle modes.",
+              "77 specialist calculators across percentage, business, finance, mathematics, geometry, statistics, calculus, dates, everyday and engineering topics.",
+              "Calculation history and a calculation tape with notes, running totals and TXT/CSV export."
             ],
             "ar": [
-              "محرك مخصص لتحليل التعبيرات دون الاعتماد على Python eval().",
-              "حسابات أعداد صحيحة بدقة كاملة للعمليات المدعومة ونتائج عشرية أنظف.",
-              "حساب النسب المئوية بأسلوب تجاري، والضرب الضمني والمتغيرات ومعاينة فورية للنتيجة.",
-              "شريط عمليات بملاحظات ومجموع تراكمي وإعادة العملية للحاسبة وتصدير TXT/CSV."
+              "حاسبة علمية بمحرك مخصص لتحليل التعبيرات والمتغيرات والذاكرة وأنماط الزوايا.",
+              "77 حاسبة متخصصة تشمل النسب والأعمال والتمويل والرياضيات والهندسة والإحصاء والتفاضل والتكامل والتواريخ والاستخدامات اليومية.",
+              "سجل وشريط للعمليات مع الملاحظات والمجموع التراكمي والتصدير إلى TXT وCSV."
             ]
           }
         },
         {
           "title": {
-            "en": "57 specialized calculators",
-            "ar": "57 حاسبة متخصصة"
+            "en": "Scientific and engineering workspaces",
+            "ar": "مساحات العمل العلمية والهندسية"
           },
           "items": {
             "en": [
-              "57 tools across 10 categories, including percentages, business, finance and mathematics.",
-              "Geometry, statistics, calculus, date calculations and more.",
-              "Results update as values are entered; many fields accept mathematical expressions."
+              "Explore function graphs, symbolic mathematics, units and dimensional analysis.",
+              "Work with numerical ODE methods, Fourier analysis, linear algebra, statistics, complex numbers and PDEs.",
+              "Use research notebooks and scientific reporting tools to organize and present work."
             ],
             "ar": [
-              "57 أداة ضمن 10 فئات، تشمل النسب المئوية والأعمال والتمويل والرياضيات.",
-              "الهندسة والإحصاء والتفاضل والتكامل وحسابات التاريخ وغيرها.",
-              "تتحدث النتائج أثناء إدخال القيم، وتقبل حقول كثيرة التعبيرات الرياضية."
+              "استكشف رسم الدوال والرياضيات الرمزية والوحدات وتحليل الأبعاد.",
+              "استخدم الطرق العددية للمعادلات التفاضلية وتحليل فورييه والجبر الخطي والإحصاء والأعداد المركبة والمعادلات التفاضلية الجزئية.",
+              "نظّم عملك باستخدام دفاتر البحث وأدوات إعداد التقارير العلمية."
             ]
           }
         },
         {
           "title": {
-            "en": "Unit conversion and graph plotting",
-            "ar": "تحويل الوحدات ورسم الدوال"
+            "en": "A flexible bilingual workspace",
+            "ar": "مساحة عمل مرنة وثنائية اللغة"
           },
           "items": {
             "en": [
-              "Convert across 16 categories, including data storage, network speed, length, weight, area, volume, pressure, energy and temperature.",
-              "Specialized formulas for temperature and fuel consumption.",
-              "Plot two functions, zoom, pan and view automatically scaled graphs."
+              "Arabic and English interface with RTL/LTR layout, light and dark themes.",
+              "Tabbed and detachable workspaces, favorites, recent tools and saved projects.",
+              "Free and Pro access controls with signed license verification and device management."
             ],
             "ar": [
-              "تحويل بين 16 فئة، منها تخزين البيانات وسرعة الشبكة والطول والوزن والمساحة والحجم والضغط والطاقة والحرارة.",
-              "معادلات متخصصة للحرارة واستهلاك الوقود.",
-              "رسم دالتين مع التكبير والتحريك وضبط تلقائي لمقياس الرسم."
+              "واجهة عربية وإنجليزية مع دعم RTL/LTR ومظهري الفاتح والداكن.",
+              "مساحات عمل بعلامات تبويب ونوافذ منفصلة والمفضلة والأدوات الأخيرة والمشروعات المحفوظة.",
+              "مستويات وصول Free وPro مع التحقق الموقّع من الترخيص وإدارة الأجهزة."
             ]
           }
         },
         {
           "title": {
-            "en": "Built-in cashier and POS workspace",
-            "ar": "مساحة كاشير ونقطة بيع مدمجة"
+            "en": "Local-first operation",
+            "ar": "تشغيل يعتمد على العمل المحلي"
           },
           "items": {
             "en": [
-              "Maintain products, barcodes, prices, costs, stock and categories.",
-              "Create invoices, track payment methods and monitor stock levels.",
-              "Configure store details, tax, currency, receipt layout and invoice numbering.",
-              "Import and export product lists with CSV; maintain local sales records."
+              "Core calculations and user workspaces operate locally on your PC.",
+              "License verification, payment information and signed update checks use the configured HMZ service.",
+              "Designed for Windows 10/11 x64 and Microsoft Edge WebView2 Runtime."
             ],
             "ar": [
-              "إدارة المنتجات والباركود والأسعار والتكلفة والمخزون والفئات.",
-              "إنشاء الفواتير وتسجيل طرق الدفع ومتابعة مستويات المخزون.",
-              "إعداد بيانات المتجر والضريبة والعملة وتنسيق الإيصال وترقيم الفواتير.",
-              "استيراد وتصدير قوائم المنتجات عبر CSV والاحتفاظ بسجلات المبيعات محلياً."
-            ]
-          }
-        },
-        {
-          "title": {
-            "en": "Performance and customization",
-            "ar": "الأداء والتخصيص"
-          },
-          "items": {
-            "en": [
-              "Lazy loading builds the main calculator first and loads heavier workspaces on demand.",
-              "Arabic/English RTL/LTR, Light/Dark/System themes and six accent colors.",
-              "Four interface sizes, always-on-top mode, keyboard shortcuts and saved state.",
-              "Settings backup and recovery with bounded crash logs."
-            ],
-            "ar": [
-              "تحميل كسول يبدأ بالحاسبة الرئيسية ثم يحمّل المساحات الأثقل عند الحاجة.",
-              "عربي وإنجليزي RTL/LTR وثيمات فاتح وداكن وتلقائي وستة ألوان تمييز.",
-              "أربعة أحجام للواجهة والتثبيت فوق النوافذ واختصارات وحفظ الحالة.",
-              "نسخ احتياطي للإعدادات واستعادتها وسجلات أعطال محدودة الحجم."
+              "تعمل الحسابات الأساسية ومساحات عمل المستخدم محلياً على جهازك.",
+              "يستخدم التطبيق خدمة HMZ للتحقق من الترخيص وعرض معلومات الدفع وفحص التحديثات الموقّعة.",
+              "مصمم لنظام Windows 10/11 بنواة x64 ويتطلب Microsoft Edge WebView2 Runtime."
             ]
           }
         }
       ],
       "notes": {
         "en": [
-          "The POS records payment methods; it does not process card, wallet or bank transactions through a payment gateway.",
-          "Currency calculations use rates entered by the user; live exchange rates are not supplied.",
-          "Direct ESC/POS thermal-printer integration is not currently supported. Receipts open in a browser for printing.",
-          "The Applications tab and update notifications may use the internet; core calculations and cashier records are local."
+          "The portable EXE requires Microsoft Edge WebView2 Runtime; the installer includes the Microsoft-signed bootstrapper and can install the runtime when needed.",
+          "The 3.0.0 Windows package is undergoing final build and installation verification; the download file will be refreshed after that verification.",
+          "The EULA and privacy policy are drafts and should not be treated as finalized legal advice."
         ],
         "ar": [
-          "نقطة البيع تسجل طرق الدفع، لكنها لا تعالج معاملات البطاقات أو المحافظ أو البنوك عبر بوابة دفع.",
-          "حسابات العملات تعتمد على أسعار يدخلها المستخدم؛ لا يوفر التطبيق أسعار صرف مباشرة.",
-          "لا يوجد حالياً تكامل مباشر مع طابعات ESC/POS الحرارية؛ تُفتح الإيصالات في المتصفح للطباعة.",
-          "قد يستخدم تبويب التطبيقات وإشعارات التحديث الإنترنت؛ أما الحسابات الأساسية وسجلات الكاشير فمحلية."
+          "تتطلب النسخة المحمولة EXE وجود Microsoft Edge WebView2 Runtime؛ ويتضمن المثبّت أداة Microsoft الموقّعة لتثبيت المحرك عند الحاجة.",
+          "تخضع حزمة Windows للإصدار 3.0.0 للتحقق النهائي من البناء والتثبيت، وسيتم تحديث ملف التنزيل بعد اجتياز التحقق.",
+          "اتفاقية الاستخدام وسياسة الخصوصية مسودتان وليستا وثيقتين قانونيتين نهائيتين."
         ]
       },
       "audience": {
-        "en": "Shop owners, office users, students, accountants and anyone who needs quick calculations, conversions or a lightweight local POS.",
-        "ar": "أصحاب المتاجر وموظفو المكاتب والطلاب والمحاسبون وكل من يحتاج حسابات وتحويلات سريعة أو نقطة بيع محلية خفيفة."
+        "en": "Students, engineers, researchers, educators and technical professionals who need a versatile scientific calculation environment.",
+        "ar": "الطلاب والمهندسون والباحثون والمعلمون والمتخصصون الذين يحتاجون إلى بيئة متنوعة للحسابات العلمية والهندسية."
       }
     },
     {
