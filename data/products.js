@@ -1,6 +1,6 @@
 /* HMZ-Bytes product catalog. Update this file when a product changes or a new app is released. */
 window.HMZ_CATALOG = {
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "currency": "USD",
   "license": {
     "en": "Gumroad licenses support up to 2 devices and require online verification every 7 days. Direct licenses issued by HMZ-Bytes are verified every 14 days.",
@@ -169,23 +169,23 @@ window.HMZ_CATALOG = {
         "ar": "الحسابات العلمية والهندسية"
       },
       "tagline": {
-        "en": "A complete scientific and engineering workspace for Windows.",
-        "ar": "مساحة عمل متكاملة للحسابات العلمية والهندسية على Windows."
+        "en": "77 calculators. Advanced scientific labs. One focused Windows workspace.",
+        "ar": "77 حاسبة. معامل علمية متقدمة. مساحة عمل واحدة على Windows."
       },
       "summary": {
-        "en": "OmniCalc Studio 3.0.0 brings 77 specialist calculators together with graphing, symbolic mathematics, numerical methods, scientific workspaces, notebooks and reporting in one bilingual Windows app.",
-        "ar": "يجمع OmniCalc Studio 3.0.0 عدد 77 حاسبة متخصصة مع رسم الدوال والرياضيات الرمزية والطرق العددية والمعامل العلمية ودفاتر العمل والتقارير في تطبيق Windows واحد ثنائي اللغة."
+        "en": "Move from everyday calculations to advanced scientific work in one bilingual desktop app. OmniCalc Studio 3.0.0 combines 77 specialist calculators with graphing, symbolic mathematics, numerical methods, engineering workspaces, research notebooks and scientific reporting.",
+        "ar": "انتقل من الحسابات اليومية إلى العمل العلمي المتقدم داخل تطبيق مكتبي واحد ثنائي اللغة. يجمع OmniCalc Studio 3.0.0 عدد 77 حاسبة متخصصة مع رسم الدوال والرياضيات الرمزية والطرق العددية ومساحات العمل الهندسية ودفاتر البحث والتقارير العلمية."
       },
       "highlights": {
         "en": [
           "77 specialist calculators",
-          "Scientific & engineering labs",
-          "Arabic / English workspace"
+          "Graphing & scientific workspaces",
+          "Arabic / English · RTL / LTR"
         ],
         "ar": [
           "77 حاسبة متخصصة",
-          "معامل علمية وهندسية",
-          "واجهة عربية وإنجليزية"
+          "رسم الدوال ومساحات علمية",
+          "عربي / English · RTL / LTR"
         ]
       },
       "platform": "Windows 10 / 11 x64",
@@ -265,14 +265,14 @@ window.HMZ_CATALOG = {
       ],
       "notes": {
         "en": [
-          "The portable EXE requires Microsoft Edge WebView2 Runtime; the installer includes the Microsoft-signed bootstrapper and can install the runtime when needed.",
-          "The 3.0.0 Windows package is undergoing final build and installation verification; the download file will be refreshed after that verification.",
-          "The EULA and privacy policy are drafts and should not be treated as finalized legal advice."
+          "Windows 3.0.0 has passed the automated CI build, packaged-app smoke test, and installer install/run/uninstall checks.",
+          "The Gumroad attachment has not yet been replaced with the verified 3.0.0 package. Confirm the download version on the Gumroad listing before purchasing.",
+          "The portable EXE requires Microsoft Edge WebView2 Runtime. The installer includes Microsoft's signed bootstrapper and can install the runtime when needed."
         ],
         "ar": [
-          "تتطلب النسخة المحمولة EXE وجود Microsoft Edge WebView2 Runtime؛ ويتضمن المثبّت أداة Microsoft الموقّعة لتثبيت المحرك عند الحاجة.",
-          "تخضع حزمة Windows للإصدار 3.0.0 للتحقق النهائي من البناء والتثبيت، وسيتم تحديث ملف التنزيل بعد اجتياز التحقق.",
-          "اتفاقية الاستخدام وسياسة الخصوصية مسودتان وليستا وثيقتين قانونيتين نهائيتين."
+          "اجتاز إصدار Windows 3.0.0 البناء الآلي واختبار تشغيل التطبيق المعبأ واختبارات تثبيت المثبّت وتشغيله وإزالته.",
+          "لم يُستبدل ملف Gumroad بعد بالحزمة التي اجتازت التحقق للإصدار 3.0.0. يُرجى التأكد من نسخة ملف التنزيل في صفحة Gumroad قبل الشراء.",
+          "تتطلب النسخة المحمولة EXE وجود Microsoft Edge WebView2 Runtime. ويتضمن المثبّت أداة Microsoft الموقّعة لتثبيت المحرك عند الحاجة."
         ]
       },
       "audience": {
