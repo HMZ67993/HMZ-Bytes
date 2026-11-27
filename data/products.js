@@ -265,13 +265,13 @@ window.HMZ_CATALOG = {
       ],
       "notes": {
         "en": [
-          "Windows 3.0.0 has passed the automated CI build, packaged-app smoke test, and installer install/run/uninstall checks.",
-          "The Gumroad attachment has not yet been replaced with the verified 3.0.0 package. Confirm the download version on the Gumroad listing before purchasing.",
+          "The Windows 3.0.0 build passed the automated CI build, packaged-app smoke test, and installer install/run/uninstall checks.",
+          "After installation, confirm that the application identifies itself as version 3.0.0.",
           "The portable EXE requires Microsoft Edge WebView2 Runtime. The installer includes Microsoft's signed bootstrapper and can install the runtime when needed."
         ],
         "ar": [
-          "اجتاز إصدار Windows 3.0.0 البناء الآلي واختبار تشغيل التطبيق المعبأ واختبارات تثبيت المثبّت وتشغيله وإزالته.",
-          "لم يُستبدل ملف Gumroad بعد بالحزمة التي اجتازت التحقق للإصدار 3.0.0. يُرجى التأكد من نسخة ملف التنزيل في صفحة Gumroad قبل الشراء.",
+          "اجتاز بناء Windows 3.0.0 اختبارات البناء الآلي وتشغيل التطبيق المعبأ وتثبيت المثبّت وتشغيله وإزالته.",
+          "بعد التثبيت، تأكد من أن التطبيق يعرض رقم الإصدار 3.0.0.",
           "تتطلب النسخة المحمولة EXE وجود Microsoft Edge WebView2 Runtime. ويتضمن المثبّت أداة Microsoft الموقّعة لتثبيت المحرك عند الحاجة."
         ]
       },
